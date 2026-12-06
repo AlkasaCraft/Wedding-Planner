@@ -103,7 +103,7 @@ if(!S.x.atm)S.x.atm=[];
 const atmH=()=>X('atm').map((r,i)=>`<div class="atm" style="background:${ATG[i%3]}"><div class="at"><span>${esc(r.bank||'')}</span><button class="dots" data-ed="atm:${i}" aria-label="opsi">⋮</button></div><b>${esc(r.an)}</b><div class="no">${esc(r.no)}</div></div>`).join('')+`<button class="atmadd" data-ox="atm" aria-label="Tambah kartu">+</button>`;
 SCH.sesM={t:'Seserahan Menikah',c:SES};SCH.sesL={t:'Seserahan Lamaran',c:SES};
 SCH.lam={t:'Checklist Lamaran',sum:['est','fin'],c:[['no','No','no'],['item','Item','text'],['ket','Ket.','chk'],['brand','Brand','text'],['toko','Toko','sel',['Offline','Online']],['det','Detail','text'],['pic','PIC','sel',['','CPP','CPW']],['est','Estimasi','num'],['link','Link','link'],['fin','Harga Final','num']]};
-S.i=Object.assign({venue:"SASA'S HOME",sasa:0,adham:0,mvenue:'',msasa:0,madham:0},S.i);
+S.i=Object.assign({venue:"CPW'S HOME",cpw:0,cpp:0,mvenue:'',mcpw:0,mcpp:0},S.i);
 const isd=v=>/^\d{4}-\d\d-\d\d$/.test(v||'');
 if(!isd(S.i.dt))S.i.dt=S.d.lamaran||'2027-02-07';
 if(!isd(S.i.mdt))S.i.mdt=S.d.menikah||'2027-07-17';
